@@ -1,4 +1,6 @@
-<p><img src="assets/banner.svg" alt="Armando Tamayo. I build data pipelines, the apps on top of them, and the servers underneath." width="100%"></p>
+<p><img src="assets/banner.svg" alt="Armando Tamayo. Just a kid trying to make it. A ladybug climbs a chart of my LeetCode progress." width="100%"></p>
+
+<p align="right"><sub>MandoBug climbs my real <a href="https://lcdashboard.live">LeetCode progress</a></sub></p>
 
 <p>
 <a href="https://www.linkedin.com/in/armando-tamayo-518519335/"><img src="https://img.shields.io/badge/LinkedIn-111c3a?style=for-the-badge" alt="LinkedIn"></a>
@@ -6,11 +8,11 @@
 <a href="https://homelab.taila5a760.ts.net:8443"><img src="https://img.shields.io/badge/Live%20dashboard-ffc53d?style=for-the-badge&logo=grafana&logoColor=111c3a" alt="Live dashboard"></a>
 </p>
 
-Hi, I'm Armando! 👋 I study Computer Engineering and Applied Math at UC Santa Cruz and graduate in June 2027. I also run a small home server where I build real systems and find out how they break.
+Hi, I'm Armando! 👋 I'm a senior at UC Santa Cruz studying Computer Engineering and Applied Math, and I graduate in June 2027. I work on data and AI agents at G-P, and I run my own projects on a mini PC at home.
 
 **Right now**
 
-- 💼 Data & Analytics Engineering Intern at **G-P (Globalization Partners)**, working on data pipelines and AI analytics in Databricks
+- 💼 Data & Analytics Engineering Intern at **G-P (Globalization Partners)**, building AI agents and LLM pipelines in Python and Databricks
 - ⚡ Data & Software Engineering Intern at the **RREES Lab**, building a real-time power grid monitor
 - 🛰️ Just finished [Narrative Radar](https://github.com/MandoBug/narrative-radar)
 - ♟️ Picking something fun to build next. It's between a chess coach and a Rocket League replay analyzer
@@ -151,13 +153,14 @@ A $160 HP mini PC running Ubuntu Server. It hosts Narrative Radar on Kubernetes 
 **G-P (Globalization Partners)** · Remote
 
 *Data & Analytics Engineering Intern, Nov 2026 to present*
-- Raised support ticket to employee matching from **79.5% to 93.0%** on **37.6K tickets**, at 98.6% accuracy, with SQL and LLMs
-- Built an AI analytics agent that **doubled answer accuracy** over the dashboard's built-in assistant, 16 of 17 against 8 of 17
+- Built an AI agent on Databricks Genie with **twice the accuracy** of the dashboard's built-in assistant, 16 of 17 against 8 of 17
+- Wrote an eval suite that tests it on 23 questions, 10 held out from tuning. It passes all 23
+- Built an LLM pipeline in Python and SQL that raised ticket matching from **79.5% to 93.0%** on **37.6K tickets**, checked against an answer key at 98.6% accuracy
 
 *Data Platform Product Intern, June to Nov 2026*
-- Helped drive **$4M in upsells** with a dashboard that scores integration health and flags low-usage customers
 - Cut data access approvals from **over a week to minutes** with an audited FastAPI and React app
-- Placed **2nd of 200+ teams** at the company hackathon with an AI agent that fixes payroll errors
+- Built an AI agent that fixes flagged payroll errors and placed **2nd of 200+ teams** at the company hackathon
+- Helped drive **$4M in upsells** with a dashboard that scores integration health
 
 **RREES Lab, UC Santa Cruz** · *Data & Software Engineering Intern, Sept 2026 to present*
 - Streaming sensor data from Raspberry Pi field nodes and detecting voltage problems in real time. Advised by Prof. Patrick Mantey

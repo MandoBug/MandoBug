@@ -1,0 +1,23 @@
+name: Redraw the banner
+
+on:
+  schedule:
+    - cron: "17 10 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 banner/draw.py
+      - name: Save it if I solved something new
+        run: |
+          git diff --quiet assets/banner.svg && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Redraw banner" assets/banner.svg
+          git push

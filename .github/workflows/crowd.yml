@@ -1,0 +1,41 @@
+name: Seat a visitor in the crowd
+
+on:
+  issues:
+    types: [opened]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  seat:
+    if: github.event_name == 'workflow_dispatch' || startsWith(github.event.issue.title, 'bug:')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Draw them in
+        env:
+          VISITOR: ${{ github.event.issue.user.login }}
+          TITLE: ${{ github.event.issue.title }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          # If two people file at once, the slower one starts over from the newest crowd
+          for attempt in 1 2 3 4 5; do
+            python3 crowd/draw.py
+            git add crowd/fans.json assets/bye.svg
+            git diff --cached --quiet && exit 0
+            git commit -m "Update the crowd"
+            git push && exit 0
+            git fetch origin main
+            git reset --hard origin/main
+          done
+          exit 1
+      - name: Close the bug
+        if: github.event_name == 'issues'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ISSUE: ${{ github.event.issue.number }}
+        run: gh issue close "$ISSUE" --comment "Thanks for stopping by! You're in the crowd now. Give it a few minutes, then refresh my profile and look for your name."

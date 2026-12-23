@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" role="img" aria-label="MandoBug climbs a staircase of books and a graduation cap lands on his head.">
+<style>
+  .climb { animation: climb 8s linear infinite; }
+  .cap { animation: cap 8s ease-in infinite; }
+  .show { animation: show 8s linear infinite; }
+  .yay { animation: yay 8s ease-in-out infinite; }
+  .tassel { transform-origin: 14px -2px; animation: swing 1.2s ease-in-out infinite alternate; }
+  .cloud { animation: drift 30s ease-in-out infinite alternate; }
+  .walking { animation: step .22s steps(1) infinite; }
+  .other { animation-delay: -.11s; }
+  @keyframes step { 50% { transform: translateX(4px); } }
+  @keyframes swing { from { transform: rotate(-14deg); } to { transform: rotate(16deg); } }
+  @keyframes drift { to { transform: translateX(40px); } }
+  .feeler { transform-origin: 26px -20px; animation: feel 1.6s ease-in-out infinite; }
+  @keyframes feel { 50% { transform: rotate(9deg); } }
+  @keyframes climb { 0% { transform: translate(-60px, 262px) rotate(0deg) } 10% { transform: translate(22px, 262px) rotate(0deg) } 13.12% { transform: translate(22px, 262px) rotate(0deg) } 16.25% { transform: translate(59.0px, 202px) rotate(-10deg) } 19.38% { transform: translate(96px, 228px) rotate(0deg) } 22.5% { transform: translate(96px, 228px) rotate(0deg) } 25.62% { transform: translate(136.0px, 168px) rotate(-10deg) } 28.75% { transform: translate(176px, 194px) rotate(0deg) } 31.87% { transform: translate(176px, 194px) rotate(0deg) } 35% { transform: translate(216.0px, 134px) rotate(-10deg) } 38.12% { transform: translate(256px, 160px) rotate(0deg) } 41.25% { transform: translate(256px, 160px) rotate(0deg) } 44.38% { transform: translate(296.0px, 100px) rotate(-10deg) } 47.5% { transform: translate(336px, 126px) rotate(0deg) } 80% { transform: translate(336px, 126px) rotate(0deg) } 83.75% { transform: translate(410px, 102px) rotate(8deg) } 88.12% { transform: translate(470px, 262px) rotate(0deg) } 92.5% { transform: translate(560px, 262px) rotate(0deg) } 100% { transform: translate(560px, 262px) rotate(0deg) } }
+  @keyframes cap { 0% { transform: translate(0px, -190px) rotate(-20deg) } 48.75% { transform: translate(0px, -190px) rotate(-20deg) } 56.88% { transform: translate(0px, 0px) rotate(4deg) } 58.75% { transform: translate(0px, -9px) rotate(-4deg) } 60.62% { transform: translate(0px, 0px) rotate(0deg) } 99.75% { transform: translate(0px, 0px) rotate(0deg) } 100% { transform: translate(0px, 0px) rotate(0deg) } }
+  @keyframes show { 0% { opacity: 0 } 48.5% { opacity: 0 } 48.75% { opacity: 1 } 98.75% { opacity: 1 } 99.38% { opacity: 0 } 100% { opacity: 0 } }
+  @keyframes yay { 0% { transform: translateY(0px) } 61.25% { transform: translateY(0px) } 63.25% { transform: translateY(-16px) } 65.25% { transform: translateY(0px) } 65.38% { transform: translateY(0px) } 67.38% { transform: translateY(-16px) } 69.38% { transform: translateY(0px) } 69.5% { transform: translateY(0px) } 71.5% { transform: translateY(-16px) } 73.5% { transform: translateY(0px) } 100% { transform: translateY(0px) } }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
+<clipPath id="card"><rect width="480" height="300" rx="16"/></clipPath>
+<g clip-path="url(#card)">
+<rect width="480" height="300" fill="#cfe7f1"/>
+<circle cx="92" cy="76" r="36" fill="#ffe2a1"/>
+<path class="cloud" fill="#fff" d="M196 70a13 13 0 0 1 2 -26a20 20 0 0 1 38 -2a15 15 0 0 1 27 9a10 10 0 0 1 -2 19Z"/>
+<path fill="#c3dba2" d="M0 208C90 170 200 190 300 206S430 180 480 192V300H0Z"/>
+<rect y="262" width="480" height="40" fill="#3f8a4a"/>
+<path d="M30 263q-2.7 -9 -8.1 -12.6M30 263q0 -10.8 2 -17.1M30 263q3.6 -8.1 9 -10.8" fill="none" stroke="#1f4d35" stroke-width="2.88" stroke-linecap="round"/><path d="M440 263q-3 -10 -9 -14M440 263q0 -12 2 -19M440 263q4 -9 10 -12" fill="none" stroke="#1f4d35" stroke-width="3.2" stroke-linecap="round"/><path d="M456 248v14" stroke="#1f4d35" stroke-width="3" stroke-linecap="round"/><g fill="#f4a6b4"><circle cx="456.0" cy="241.8" r="5.0"/><circle cx="461.9" cy="246.1" r="5.0"/><circle cx="459.7" cy="253.1" r="5.0"/><circle cx="452.3" cy="253.0" r="5.0"/><circle cx="450.1" cy="246.1" r="5.0"/></g><circle cx="456" cy="248" r="3.6" fill="#fafbf0"/>
+<rect x="55" y="229.5" width="76" height="32.5" rx="4" fill="#3f8a4a"/><path d="M67 232v28M74 232v28" stroke="#fafbf0" stroke-width="2.5" opacity=".75"/><rect x="135" y="229.5" width="76" height="32.5" rx="4" fill="#1f4d35"/><path d="M147 232v28M154 232v28" stroke="#fafbf0" stroke-width="2.5" opacity=".75"/><rect x="141" y="195.5" width="76" height="32.5" rx="4" fill="#dd3b33"/><path d="M153 198v28M160 198v28" stroke="#fafbf0" stroke-width="2.5" opacity=".75"/><rect x="215" y="229.5" width="76" height="32.5" rx="4" fill="#1f4d35"/><path d="M227 232v28M234 232v28" stroke="#fafbf0" stroke-width="2.5" opacity=".75"/><rect x="221" y="195.5" width="76" height="32.5" rx="4" fill="#3f8a4a"/><path d="M233 198v28M240 198v28" stroke="#fafbf0" stroke-width="2.5" opacity=".75"/><rect x="217" y="161.5" width="76" height="32.5" rx="4" fill="#f4a6b4"/><path d="M229 164v28M236 164v28" stroke="#fafbf0" stroke-width="2.5" opacity=".75"/><rect x="295" y="229.5" width="76" height="32.5" rx="4" fill="#3f8a4a"/><path d="M307 232v28M314 232v28" stroke="#fafbf0" stroke-width="2.5" opacity=".75"/><rect x="301" y="195.5" width="76" height="32.5" rx="4" fill="#dd3b33"/><path d="M313 198v28M320 198v28" stroke="#fafbf0" stroke-width="2.5" opacity=".75"/><rect x="297" y="161.5" width="76" height="32.5" rx="4" fill="#fafbf0"/><path d="M309 164v28M316 164v28" stroke="#1f4d35" stroke-width="2.5" opacity=".75"/><rect x="300" y="127.5" width="76" height="32.5" rx="4" fill="#1f4d35"/><path d="M312 130v28M319 130v28" stroke="#fafbf0" stroke-width="2.5" opacity=".75"/>
+<g class="climb"><g class="yay"><g transform="scale(1.25)"><g stroke="#14301f" stroke-width="3.4" stroke-linecap="round"><path class="walking" d="M-15 -8L-18 -2M2 -8L-1 -2M17 -8L14 -2"/><path class="walking other" d="M-11 -8L-9 -2M6 -8L8 -2M21 -8L23 -2"/></g>
+<g class="feeler" fill="none" stroke="#14301f" stroke-width="2.6" stroke-linecap="round"><path d="M30 -23Q33 -35 42 -36M25 -24Q25 -37 33 -42"/></g>
+<g fill="#fafbf0" stroke="#fafbf0" stroke-width="5" stroke-linejoin="round"><path d="M-27 -8A27 25 0 0 1 27 -8Z"/><circle cx="26" cy="-15" r="10.5"/></g>
+<circle cx="26" cy="-15" r="10.5" fill="#14301f"/><path d="M-27 -8A27 25 0 0 1 27 -8Z" fill="#dd3b33"/>
+<g fill="#14301f"><circle cx="-13" cy="-18" r="4.4"/><circle cx="2" cy="-25" r="4.2"/><circle cx="14" cy="-15" r="3.8"/><circle cx="-1" cy="-13" r="3.2"/></g>
+<circle cx="31" cy="-17" r="3.6" fill="#fff"/><circle cx="32.2" cy="-17" r="1.7" fill="#14301f"/><g class="show"><g class="cap"><g transform="translate(21 -31) rotate(-10)"><path d="M-10 0V7C-4 11 5 11 11 7V0Z" fill="#14301f"/><path d="M-20 -2L0 -10L21 -2L1 6Z" fill="#14301f" stroke="#fafbf0" stroke-width="1.6" stroke-linejoin="round"/><g class="tassel"><path d="M1 -2L14 -1V10" fill="none" stroke="#f4a6b4" stroke-width="2.4"/><circle cx="14" cy="11" r="2.8" fill="#f4a6b4"/></g></g></g></g></g></g></g>
+</g>
+</svg>

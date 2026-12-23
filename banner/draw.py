@@ -1,7 +1,9 @@
-"""Draws assets/banner.svg: a ladybug climbing my real LeetCode progress."""
+"""Draws assets/banner.svg: a ladybug climbing a vine that grows with my LeetCode progress."""
 
 import json
+from bisect import bisect_left
 from datetime import date, timedelta
+from math import atan2, degrees, dist
 from pathlib import Path
 from urllib.request import urlopen
 
@@ -9,17 +11,21 @@ SUBMISSIONS = "https://web-production-804c4.up.railway.app/submissions"
 HERE = Path(__file__).parent
 
 LEFT, RIGHT = 0, 1120
-BOTTOM, TOP = 292, 92
+BOTTOM, TOP = 326, 96
 WALK_SECONDS = 7
+LEAF_EVERY = 50
 
 
 def main():
     days = days_i_solved_something_new(get_submissions())
     totals = running_totals(days)
-    line = smooth_line(place_on_banner(totals))
+    points = place_on_banner(totals)
+    line = smooth_line(points)
 
     svg = (HERE / "template.svg").read_text()
     svg = svg.replace("{line}", line)
+    svg = svg.replace("{leaves}", grow_leaves(points, len(days)))
+    svg = svg.replace("{stop}", str(stop_before_flower(points)))
     svg = svg.replace("{solved}", str(len(days)))
     svg = svg.replace("{months}", month_labels(days[0], days[-1]))
     svg = svg.replace("{walk}", str(WALK_SECONDS))
@@ -84,6 +90,39 @@ def smooth_line(points):
     return path
 
 
+def grow_leaves(points, solved):
+    """A leaf for every 50 problems, on alternating sides, as the ladybug walks by."""
+    walked = distances(points)
+    leaves = ""
+    for n in range(LEAF_EVERY, solved, LEAF_EVERY):
+        y = BOTTOM - (BOTTOM - TOP) * n / solved
+        i = bisect_left(points, -y, key=lambda p: -p[1])
+        (x1, y1), (x2, y2) = points[i - 1], points[i]
+        part = (y - y1) / (y2 - y1)
+        x = x1 + part * (x2 - x1)
+        when = WALK_SECONDS * (walked[i - 1] + part * (walked[i] - walked[i - 1])) / walked[-1]
+        side = 1 if n % (2 * LEAF_EVERY) else -1
+        tilt = degrees(atan2(y2 - y1, x2 - x1))
+        leaves += (
+            f'<g transform="translate({x:.0f} {y:.0f}) rotate({tilt:.0f}) scale(1 {side})">'
+            f'<use href="#leaf" class="leaf" style="animation-delay:{when:.1f}s"/></g>'
+        )
+    return leaves
+
+
+def stop_before_flower(points, gap=88):
+    """How far along the vine to walk, so he stops just under the flower."""
+    return round(1 - gap / distances(points)[-1], 3)
+
+
+def distances(points):
+    """How long the vine is at each point."""
+    total = [0]
+    for a, b in zip(points, points[1:]):
+        total.append(total[-1] + dist(a, b))
+    return total
+
+
 def month_labels(first, last):
     labels = ""
     month = first.replace(day=1)
@@ -91,7 +130,7 @@ def month_labels(first, last):
         x = across(month, first, last)
         if month.month in (1, 5, 9) and 40 < x < RIGHT - 40:
             text = month.strftime("%b %Y")
-            labels += f'<text x="{x:.0f}" y="322">{text}</text>'
+            labels += f'<text x="{x:.0f}" y="367">{text}</text>'
         month = (month + timedelta(days=32)).replace(day=1)
     return labels
 

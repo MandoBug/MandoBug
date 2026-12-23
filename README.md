@@ -23,14 +23,17 @@ Hi, I'm Armando! 👋 I'm a senior at UC Santa Cruz studying Computer Engineerin
 
 ### 🛰️ [Narrative Radar](https://github.com/MandoBug/narrative-radar)
 
-Reads every public Bluesky post and shows when people suddenly start talking about a brand or public figure.
+Reads every public Bluesky post and shows when people suddenly start talking about a brand or public figure. It flagged SpaceX's Starship catch within about **5 minutes**.
 
-<p><a href="https://homelab.taila5a760.ts.net:8443"><img src="assets/narrative-radar.gif" alt="Narrative Radar demo" width="680"></a></p>
+<p><a href="https://homelab.taila5a760.ts.net:8443"><img src="assets/narrative-radar.gif" alt="Narrative Radar demo" width="100%"></a></p>
 
-- Flagged SpaceX's Starship catch within about **5 minutes**
-- Processes **95% of posts in under 2 seconds** in normal traffic, about 45 posts a second
-- Counts people instead of posts, so one loud account can't fake a trend
-- Runs 24/7 on Kubernetes on my home server. Merging a pull request deploys it, and I get a Discord message if posts stop moving
+**How it works.** Every dot is a post. Only the gold ones mention a name I track.
+
+<p><img src="assets/pipeline.svg" alt="How Narrative Radar works, from Bluesky to Grafana" width="100%"></p>
+
+- **95% of posts** go through in under 2 seconds in normal traffic, about 45 posts a second
+- It counts people, not posts, so one loud account can't fake a trend
+- Merging a pull request deploys it, through GitHub Actions and Argo CD
 
 `Python` `Redpanda (Kafka)` `PostgreSQL` `Kubernetes` `Argo CD` `GitHub Actions` `Prometheus` `dbt` `Grafana`
 
@@ -38,105 +41,142 @@ Reads every public Bluesky post and shows when people suddenly start talking abo
 
 <br>
 
+<table>
+<tr>
+<td width="50%" valign="top">
+
 ### 💅 [Jadybaby Nails](https://jadybabynails.com)
 
-A booking and payments app that a real nail artist uses to run her business.
+<a href="https://jadybabynails.com"><img src="assets/nail-site-demo.gif" alt="Jadybaby Nails demo" width="100%"></a>
 
-<p><a href="https://jadybabynails.com"><img src="assets/nail-site-demo.gif" alt="Jadybaby Nails demo" width="680"></a></p>
+A booking and payments app that a real nail artist runs her business on. **50+ clients**, **60+ bookings** and **$1K+ in deposits** through Stripe, all synced to her Google Calendar.
 
-- **50+ active clients**, **60+ bookings** and **$1K+ in deposits** through Stripe
-- Clients pay a deposit to request a time, which protects her from no-shows. She confirms, moves or declines it from a private dashboard
-- Confirmed bookings go straight to her Google Calendar, and refunds are automatic
+`FastAPI` `React` `TypeScript` `PostgreSQL` `Stripe`
 
-`FastAPI` `React` `TypeScript` `PostgreSQL` `Stripe` `Cloudinary` `Google Calendar API`
+[Live site](https://jadybabynails.com) · Private repo
 
-[Live site](https://jadybabynails.com) · Private repo, since it's a real business
-
-<br>
+</td>
+<td width="50%" valign="top">
 
 ### 📊 [LC Tracker](https://lcdashboard.live)
 
-The LeetCode dashboard I built for myself and use every day. It helped me go from 60 to **400+ solved**.
+<a href="https://lcdashboard.live"><img src="assets/lc-tracker.gif" alt="LC Tracker demo" width="100%"></a>
 
-<p><a href="https://lcdashboard.live"><img src="assets/lc-tracker.gif" alt="LC Tracker demo" width="680"></a></p>
+My LeetCode dashboard. I use it every day. It scores 27 topics and picks what I should study next, which helped me go from 60 to **400+ solved**. It also draws the ladybug up top.
 
-- Pulls in my submissions on its own, using a Redis queue and a worker that recovers from crashes
-- Scores 27 interview topics by how much and how recently I've practiced them, then picks what to do next
-- Brings solved problems back after 1, 7, 30 and 90 days so I don't forget them
-- Holds my study notes, with step-by-step diagrams for each topic
-
-`Python` `FastAPI` `PostgreSQL` `Redis` `React` `Recharts`
+`Python` `FastAPI` `PostgreSQL` `Redis` `React`
 
 [Live site](https://lcdashboard.live) · [Code](https://github.com/MandoBug/leetcode-tracker)
 
-<br>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-### 🌿 [Environmental Epidemiology ML Pipeline](https://ai4allenvironmentalepidemiology.streamlit.app/)
+### 🌿 [Pesticides and COPD](https://ai4allenvironmentalepidemiology.streamlit.app/)
 
-Looks at how 20+ years of pesticide use lines up with COPD hospitalizations. Won the **AI 4 Good Award** out of 200+ teams.
+<a href="https://ai4allenvironmentalepidemiology.streamlit.app/"><img src="assets/env_gif.gif" alt="Environmental epidemiology demo" width="100%"></a>
 
-<p><a href="https://ai4allenvironmentalepidemiology.streamlit.app/"><img src="assets/env_gif.gif" alt="Environmental epidemiology demo" width="680"></a></p>
+Looks at how 20+ years of pesticide use lines up with COPD hospitalizations, with 1,000+ features built from millions of records. Won the **AI 4 Good Award** out of 200+ teams.
 
-- Built 1,000+ county-year features from millions of raw records
-- Compared Linear Regression, Random Forest and XGBoost in an interactive dashboard
-
-`Python` `Pandas` `Scikit-learn` `XGBoost` `Streamlit`
+`Python` `Pandas` `Scikit-learn` `XGBoost`
 
 [Live app](https://ai4allenvironmentalepidemiology.streamlit.app/)
 
-<br>
+</td>
+<td width="50%" valign="top">
 
-### ⚖️ [Compliance Q&A Assistant](https://github.com/MandoBug/gp-rag-demo)
+### ⚖️ [Compliance Q&A](https://github.com/MandoBug/gp-rag-demo)
 
-Answers labor law questions from 11 compliance documents and shows where each answer came from. I built it while prepping for my G-P interview, and it helped me get the offer.
+<a href="https://github.com/MandoBug/gp-rag-demo"><img src="assets/gp-rag-demo.gif" alt="Compliance Q&A demo" width="100%"></a>
 
-<p><a href="https://github.com/MandoBug/gp-rag-demo"><img src="assets/gp-rag-demo.gif" alt="Compliance Q&A demo" width="680"></a></p>
-
-- Every answer comes from the 5 closest passages, with sources
-- Says "I don't know" when the documents don't cover it, because a wrong answer here is a legal problem
+Answers labor law questions from 11 documents and shows its sources. If the documents don't cover it, it says "I don't know." I built it for my G-P interview, and it helped me get the offer.
 
 `Python` `ChromaDB` `OpenAI` `Streamlit`
 
 [Code](https://github.com/MandoBug/gp-rag-demo)
 
-<br>
+</td>
+</tr>
+</table>
 
 <details>
 <summary><b>More projects</b></summary>
 
 <br>
 
-🎤 **[InterviewPal](https://interview-pal-omega.vercel.app)** · `Next.js` `TypeScript` `FastAPI` `PostgreSQL` `Redis` `Claude API`
+<table>
+<tr>
+<td width="50%" valign="top">
 
-A mock interview app that asks questions for your role, records you, and gives feedback on each answer. I was Product Owner for a team of 5 over 4 sprints. [Code](https://github.com/MandoBug/InterviewPal)
+### 🎤 [InterviewPal](https://interview-pal-omega.vercel.app)
 
-<p><img src="assets/interviewpal-demo.gif" alt="InterviewPal demo" width="680"></p><br>
+<a href="https://interview-pal-omega.vercel.app"><img src="assets/interviewpal-demo.gif" alt="InterviewPal demo" width="100%"></a>
 
-⚙️ **Multithreaded HTTP Server** · `C` `POSIX Threads` `Sockets`
+A mock interview app that asks questions for your role, records you, and gives feedback. I was Product Owner for a team of 5.
 
-An HTTP/1.1 server with a thread pool. Handles 10K+ concurrent requests with sub-millisecond responses, about 3x faster than where it started.
+`Next.js` `FastAPI` `PostgreSQL` `Claude API`
 
-📸 **[Digital Scrapbook](https://www.mandoxjadyn.love/)** · `React` `TypeScript` `Python` `Caddy` `Tailscale`
+[Code](https://github.com/MandoBug/InterviewPal)
 
-A site for 750+ photos and videos on a custom zig-zag timeline. The media is served from my home server and backed up every night.
+</td>
+<td width="50%" valign="top">
 
-<p><img src="assets/scrap_gif.gif" alt="Scrapbook demo" width="680"></p><br>
+### 📸 [Digital Scrapbook](https://www.mandoxjadyn.love/)
 
-🎵 **[Automated Beats](https://automated-beats.vercel.app/)** · `React` `TypeScript` `Vite` `Tailwind`
+<a href="https://www.mandoxjadyn.love/"><img src="assets/scrap_gif.gif" alt="Scrapbook demo" width="100%"></a>
 
-A beat maker in the browser. Stack loops with less than 50ms of audio delay, then export a 60 second track.
+750+ photos and videos on a zig-zag timeline, served from my home server and backed up every night.
 
-<p><img src="assets/beats_gif.gif" alt="Automated Beats demo" width="680"></p><br>
+`React` `TypeScript` `Caddy` `Tailscale`
 
-🌟 **[Binary Star System](https://github.com/MandoBug/BinaryStar)** · `Python` `Taichi` `NumPy`
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-Two stars orbiting each other in real time, with trails, glow and a nebula drawn on the GPU.
+### 🎵 [Automated Beats](https://automated-beats.vercel.app/)
 
-<p><img src="assets/binary-star-demo.gif" alt="Binary star demo" width="680"></p><br>
+<a href="https://automated-beats.vercel.app/"><img src="assets/beats_gif.gif" alt="Automated Beats demo" width="100%"></a>
 
-📡 **Raspberry Pi Ad Blocker** · `Linux` `DNS` `Bash`
+A beat maker in the browser. Stack loops, then export a 60 second track.
+
+`React` `TypeScript` `Vite` `Tailwind`
+
+</td>
+<td width="50%" valign="top">
+
+### 🌟 [Binary Star System](https://github.com/MandoBug/BinaryStar)
+
+<a href="https://github.com/MandoBug/BinaryStar"><img src="assets/binary-star-demo.gif" alt="Binary star demo" width="100%"></a>
+
+Two stars orbiting each other in real time, with trails and a nebula drawn on the GPU.
+
+`Python` `Taichi` `NumPy`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### ⚙️ HTTP Server
+
+An HTTP/1.1 server with a thread pool. Handles 10K+ concurrent requests with sub-millisecond responses.
+
+`C` `POSIX Threads` `Sockets`
+
+</td>
+<td width="50%" valign="top">
+
+### 📡 Raspberry Pi Ad Blocker
 
 Blocks ads and trackers for every device on my home network using Pi-hole.
+
+`Linux` `DNS` `Bash`
+
+</td>
+</tr>
+</table>
 
 </details>
 

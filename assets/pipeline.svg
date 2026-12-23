@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" role="img" aria-label="How Narrative Radar works. Every public Bluesky post goes through the ingester and Redpanda to the worker, which keeps only posts that mention a tracked name. Those go to Postgres and Grafana. dbt builds a daily history. Prometheus sends a Discord message if posts stop moving. Everything runs on Kubernetes on a mini PC at home.">
+<style>
+  text { font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; text-anchor: middle; }
+  .t { font-size: 20px; font-weight: 700; fill: #fff; }
+  .s { font-size: 14px; fill: #aebbdc; }
+  .home { font-size: 15px; font-weight: 500; fill: #aebbdc; text-anchor: start; }
+  .feeler { transform-origin: 26px -20px; animation: feel 1.6s ease-in-out infinite; }
+  @keyframes feel { 50% { transform: rotate(9deg); } }
+</style>
+<rect width="1200" height="340" rx="18" fill="#111c3a"/>
+<rect x="218" y="24" width="958" height="292" rx="16" fill="#17244a"/>
+<text class="home" x="240" y="54">Kubernetes, on a $160 mini PC at home</text>
+
+<path d="M92 150H1072" stroke="#33467a" stroke-width="2"/>
+<g fill="none" stroke="#5d6f9e" stroke-width="2" stroke-dasharray="3 6" stroke-linecap="round">
+  <path d="M312 150V222Q312 236 326 236H470M692 150V222Q692 236 678 236H534"/>
+  <path d="M502 270H92"/>
+  <path d="M882 150V262"/>
+</g>
+
+<circle r="4" fill="#8ea2d6"><animateMotion dur="4.00s" begin="-0.99s" repeatCount="indefinite" path="M92 153H692"/></circle>
+<circle r="4" fill="#8ea2d6"><animateMotion dur="4.00s" begin="-1.14s" repeatCount="indefinite" path="M92 155H692"/></circle>
+<circle r="3.5" fill="#8ea2d6"><animateMotion dur="4.00s" begin="-1.29s" repeatCount="indefinite" path="M92 151H692"/></circle>
+<circle r="3" fill="#8ea2d6"><animateMotion dur="4.00s" begin="-1.43s" repeatCount="indefinite" path="M92 143H692"/></circle>
+<circle r="3.5" fill="#8ea2d6"><animateMotion dur="4.00s" begin="-1.56s" repeatCount="indefinite" path="M92 140H692"/></circle>
+<circle r="3" fill="#8ea2d6"><animateMotion dur="4.00s" begin="-1.67s" repeatCount="indefinite" path="M92 147H692"/></circle>
+<circle r="3" fill="#8ea2d6"><animateMotion dur="4.00s" begin="-1.79s" repeatCount="indefinite" path="M92 137H692"/></circle>
+<circle r="3.5" fill="#8ea2d6"><animateMotion dur="4.00s" begin="-1.91s" repeatCount="indefinite" path="M92 142H692"/></circle>
+<circle r="3" fill="#8ea2d6"><animateMotion dur="4.00s" begin="-2.07s" repeatCount="indefinite" path="M92 158H692"/></circle>
+<circle r="3" fill="#8ea2d6"><animateMotion dur="4.00s" begin="-2.17s" repeatCount="indefinite" path="M92 149H692"/></circle>
+<circle r="3" fill="#8ea2d6"><animateMotion dur="4.00s" begin="-2.35s" repeatCount="indefinite" path="M92 160H692"/></circle>
+<circle r="3" fill="#8ea2d6"><animateMotion dur="4.00s" begin="-2.49s" repeatCount="indefinite" path="M92 162H692"/></circle>
+<circle r="3" fill="#8ea2d6"><animateMotion dur="4.00s" begin="-2.60s" repeatCount="indefinite" path="M92 145H692"/></circle>
+<circle r="3" fill="#8ea2d6"><animateMotion dur="4.00s" begin="-2.71s" repeatCount="indefinite" path="M92 155H692"/></circle>
+<circle r="3" fill="#8ea2d6"><animateMotion dur="4.00s" begin="-2.90s" repeatCount="indefinite" path="M92 162H692"/></circle>
+<circle r="3.5" fill="#8ea2d6"><animateMotion dur="4.00s" begin="-2.97s" repeatCount="indefinite" path="M92 160H692"/></circle>
+<circle r="3" fill="#8ea2d6"><animateMotion dur="4.00s" begin="-3.12s" repeatCount="indefinite" path="M92 148H692"/></circle>
+<circle r="4" fill="#8ea2d6"><animateMotion dur="4.00s" begin="-3.27s" repeatCount="indefinite" path="M92 146H692"/></circle>
+<circle r="4" fill="#8ea2d6"><animateMotion dur="4.00s" begin="-3.39s" repeatCount="indefinite" path="M92 152H692"/></circle>
+<circle r="3.5" fill="#8ea2d6"><animateMotion dur="4.00s" begin="-3.53s" repeatCount="indefinite" path="M92 145H692"/></circle>
+<circle r="3.5" fill="#8ea2d6"><animateMotion dur="4.00s" begin="-3.66s" repeatCount="indefinite" path="M92 145H692"/></circle>
+<circle r="3.5" fill="#8ea2d6"><animateMotion dur="4.00s" begin="-3.83s" repeatCount="indefinite" path="M92 142H692"/></circle>
+<circle r="4" fill="#8ea2d6"><animateMotion dur="4.00s" begin="-3.92s" repeatCount="indefinite" path="M92 138H692"/></circle>
+<circle r="4" fill="#8ea2d6"><animateMotion dur="4.00s" begin="-4.09s" repeatCount="indefinite" path="M92 148H692"/></circle>
+<circle r="4" fill="#8ea2d6"><animateMotion dur="4.00s" begin="-4.22s" repeatCount="indefinite" path="M92 147H692"/></circle>
+<circle r="4" fill="#8ea2d6"><animateMotion dur="4.00s" begin="-4.31s" repeatCount="indefinite" path="M92 149H692"/></circle>
+<circle r="3" fill="#8ea2d6"><animateMotion dur="4.00s" begin="-4.44s" repeatCount="indefinite" path="M92 162H692"/></circle>
+<circle r="3.5" fill="#8ea2d6"><animateMotion dur="4.00s" begin="-4.59s" repeatCount="indefinite" path="M92 143H692"/></circle>
+<circle r="4" fill="#8ea2d6"><animateMotion dur="4.00s" begin="-4.72s" repeatCount="indefinite" path="M92 146H692"/></circle>
+<circle r="4" fill="#8ea2d6"><animateMotion dur="4.00s" begin="-4.88s" repeatCount="indefinite" path="M92 149H692"/></circle>
+<circle r="5.5" fill="#ffc53d"><animateMotion dur="6.53s" begin="-1.24s" repeatCount="indefinite" path="M92 158H1072"/></circle>
+<circle r="5.5" fill="#ffc53d"><animateMotion dur="6.53s" begin="-2.60s" repeatCount="indefinite" path="M92 138H1072"/></circle>
+<circle r="5.5" fill="#ffc53d"><animateMotion dur="6.53s" begin="-3.51s" repeatCount="indefinite" path="M92 139H1072"/></circle>
+<circle r="5.5" fill="#ffc53d"><animateMotion dur="6.53s" begin="-5.19s" repeatCount="indefinite" path="M92 153H1072"/></circle>
+<circle r="5.5" fill="#ffc53d"><animateMotion dur="6.53s" begin="-6.50s" repeatCount="indefinite" path="M92 146H1072"/></circle>
+
+<g transform="translate(92 150)"><rect x="-67" y="-33" width="134" height="66" rx="12" fill="#111c3a" stroke="#5d6f9e" stroke-width="2"/><text class="t" y="-3">Bluesky</text><text class="s" y="18">every public post</text></g>
+<g transform="translate(312 150)"><rect x="-67" y="-33" width="134" height="66" rx="12" fill="#22335f"/><text class="t" y="-3">Ingester</text><text class="s" y="18">saves them all</text></g>
+<g transform="translate(502 150)"><rect x="-67" y="-33" width="134" height="66" rx="12" fill="#22335f"/><text class="t" y="-3">Redpanda</text><text class="s" y="18">holds 3 days</text></g>
+<g transform="translate(692 150)"><rect x="-67" y="-33" width="134" height="66" rx="12" fill="#22335f"/><text class="t" y="-3">Worker</text><text class="s" y="18">finds the names</text></g>
+<g transform="translate(882 150)"><rect x="-67" y="-33" width="134" height="66" rx="12" fill="#22335f"/><text class="t" y="-3">Postgres</text><text class="s" y="18">keeps mentions</text></g>
+<g transform="translate(1072 150)"><rect x="-67" y="-33" width="134" height="66" rx="12" fill="#22335f"/><text class="t" y="-3">Grafana</text><text class="s" y="18">shows spikes</text></g>
+<g transform="translate(502 262)"><rect x="-74" y="-33" width="148" height="66" rx="12" fill="#22335f"/><text class="t" y="-3">Prometheus</text><text class="s" y="18">watches for stalls</text></g>
+<g transform="translate(92 262)"><rect x="-67" y="-33" width="134" height="66" rx="12" fill="#111c3a" stroke="#5d6f9e" stroke-width="2"/><text class="t" y="-3">Discord</text><text class="s" y="18">messages me</text></g>
+<g transform="translate(882 262)"><rect x="-67" y="-33" width="134" height="66" rx="12" fill="#22335f"/><text class="t" y="-3">dbt</text><text class="s" y="18">daily history</text></g>
+<g transform="translate(1072 116) scale(.8)">
+      <g stroke="#dbe4fa" stroke-width="3.4" stroke-linecap="round">
+        <path d="M-15 -8L-18 -2M2 -8L-1 -2M17 -8L14 -2"/>
+        <path d="M-11 -8L-9 -2M6 -8L8 -2M21 -8L23 -2"/>
+      </g>
+      <g class="feeler" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round">
+        <path d="M30 -23Q33 -35 42 -36M25 -24Q25 -37 33 -42"/>
+      </g>
+      <g fill="#fff" stroke="#fff" stroke-width="5" stroke-linejoin="round">
+        <path d="M-27 -8A27 25 0 0 1 27 -8Z"/><circle cx="26" cy="-15" r="10.5"/>
+      </g>
+      <circle cx="26" cy="-15" r="10.5" fill="#1a2340"/>
+      <path d="M-27 -8A27 25 0 0 1 27 -8Z" fill="#e5484d"/>
+      <g fill="#1a2340">
+        <circle cx="-13" cy="-18" r="4.4"/><circle cx="2" cy="-25" r="4.2"/><circle cx="14" cy="-15" r="3.8"/><circle cx="-1" cy="-13" r="3.2"/>
+      </g>
+      <circle cx="31" cy="-17" r="3.6" fill="#fff"/><circle cx="32.2" cy="-17" r="1.7" fill="#1a2340"/>
+    </g>
+</svg>
